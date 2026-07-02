@@ -9,13 +9,41 @@
   "categories": [
     "Other"
   ],
-  "activationEvents": [],
+  "activationEvents": [
+    "*"
+  ],
   "main": "./out/extension.js",
   "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "deepDive-sidebar",
+          "title": "DeepDive",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "deepDive-sidebar": [
+        {
+          "id": "deepDive.sidebarView",
+          "name": "DeepDive Info",
+          "type": "webview"
+        }
+      ]
+    },
     "commands": [
       {
-        "command": "deepDive.helloWorld",
-        "title": "Hello World"
+        "command": "deepDive.toggleListen",
+        "title": "DeepDive: Toggle Click Listener"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "deepDive.toggleListen",
+        "key": "ctrl+alt+d",
+        "mac": "cmd+alt+d",
+        "when": "editorTextFocus"
       }
     ]
   },
