@@ -1,0 +1,17 @@
+# Compilation output
+out/
+
+# Dependencies
+node_modules/
+
+# VS Code test run temp directory
+.vscode-test/
+
+# Packaged extension files
+*.vsix
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+
+prd.md 
